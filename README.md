@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.15** — 2026-12-17
+  - If KVRNL blocks a license and asks for Turnstyle to be removed from a PC, Turnstyle now shows a notice and uninstalls itself. Your own files, like saved mixes and your music, are never touched.
+
 **v1.0.14** — 2026-12-17
   - Turnstyle now connects to KVRNL's new, faster servers for license checks and bug reports.
   - Behind-the-scenes reliability improvements - nothing changes in how you use the app.
@@ -90,15 +93,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - If KVRNL's servers are busy or down, Turnstyle keeps working and simply checks again later. It no longer mistakes an outage for an invalid key.
   - Keys are tidied up for you when you paste them: extra spaces, line breaks, odd dashes and words copied along with the key are ignored.
   - Stronger license protection, so every copy of Turnstyle is properly activated.
-
-**v1.0.10** — 2026-09-25
-  - Your cue points now stick: the cue point, hot cues and any BPM fixes are saved for every track, so a track you've prepared comes back ready to play. Set a hot cue while a loop is running and the pad saves the loop (it lights amber) — press it to jump straight back into that loop.
-  - Headphone cueing: press the headphone button under a channel on the mixer to hear that deck before the crowd does. Pick your speakers and headphones in Settings › Audio & Decks, or choose Split to use one pair of headphones — the deck you're cueing in one ear, the mix in the other. CUE/MIX and PHONES knobs set what you hear and how loud.
-  - Smarter beatmatching: every deck has its own SYNC, and it now lines up the beats as well as the tempo. TAP along to set the BPM by hand, ÷2 and ×2 fix a BPM that reads half or double speed, the − and + buttons nudge a deck to line up beats by ear, and a light by the BPM flashes on every beat. Tempo detection is more accurate too.
-  - Real scratching: drag the platter and you hear the record move with your hand — forwards, backwards, fast or slow — and when you let go it carries on right in time. New BRAKE and BACKSPIN buttons stop a track like a real turntable.
-  - Auto DJ: press “+ Up Next” on tracks in your library and switch on AUTO DJ — Turnstyle mixes them for you, loading each next track, matching the tempo, lining up the beats and crossfading at the end. Grab the crossfader any time to take over, and set the transition length in Settings.
-  - New keyboard shortcuts: W and O sync, Z/X and ,/. nudge the pitch, 1–4 and 7–0 fire hot cues (Shift clears one), and T taps the tempo. The full list is in Settings › Keyboard.
-  - Jumping to a cue or hot cue is now click-free, and the record on the platter stays where it stopped when you pause instead of jumping back.
 
 Full history → **[kvrnl.io/changelog/turnstyle](https://kvrnl.io/changelog/turnstyle/)**
 
