@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.14** — 2026-12-17
+  - Turnstyle now connects to KVRNL's new, faster servers for license checks and bug reports.
+  - Behind-the-scenes reliability improvements - nothing changes in how you use the app.
+
 **v1.0.13** — 2026-09-26
   - Usage statistics now include basic facts about your PC - Windows version, processor, memory, screens, graphics, language and time zone - so we know what to test Turnstyle on. They still never include your music, file names or anything you type, and you can switch them off any time in Settings › General › Share usage statistics.
   - Feature use and any errors are now reported more clearly, and busy DJ sets send less.
@@ -95,13 +99,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Auto DJ: press “+ Up Next” on tracks in your library and switch on AUTO DJ — Turnstyle mixes them for you, loading each next track, matching the tempo, lining up the beats and crossfading at the end. Grab the crossfader any time to take over, and set the transition length in Settings.
   - New keyboard shortcuts: W and O sync, Z/X and ,/. nudge the pitch, 1–4 and 7–0 fire hot cues (Shift clears one), and T taps the tempo. The full list is in Settings › Keyboard.
   - Jumping to a cue or hot cue is now click-free, and the record on the platter stays where it stopped when you pause instead of jumping back.
-
-**v1.0.9** — 2026-09-06
-  - The whole rig has been relaid out so everything fits on screen at any window size — no more controls hiding under the library bar — and the platters grow to fill bigger displays.
-  - Real rotary knobs for Gain, EQ, Filter and FX Wet: drag up or down, hold Shift for fine control, scroll to nudge, double-click to reset. The label shows the exact value while you turn it.
-  - A proper mixer strip in the middle: channel faders for A and B either side of a Master fader, with segmented VU meters, SYNC and the crossfader below.
-  - Vertical pitch faders beside each platter, with a centre mark and a Reset button. Top is slower, bottom is faster, like the real thing.
-  - Hot cues and beat loops now sit side by side, the track clock is overlaid on the waveform, and the deck you're controlling with the keyboard is highlighted.
 
 Full history → **[kvrnl.io/changelog/turnstyle](https://kvrnl.io/changelog/turnstyle/)**
 
