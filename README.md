@@ -71,6 +71,11 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.16** — 2026-12-18
+  - The Manage account button in Settings now opens your KVRNL account page.
+  - The license status in Settings now simply says Licensed.
+  - Fixed the description of the master volume setting.
+
 **v1.0.15** — 2026-12-17
   - If KVRNL blocks a license and asks for Turnstyle to be removed from a PC, Turnstyle now shows a notice and uninstalls itself. Your own files, like saved mixes and your music, are never touched.
 
@@ -85,14 +90,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v1.0.12** — 2026-09-25
   - Turnstyle can now tell KVRNL which features get used and for how long, plus any errors, so we know what to improve next. It never includes your music, file names or anything you type, and you can switch it off any time in Settings › General › Share usage statistics.
   - Your license check now also notes which version of Turnstyle you're running, so we can tell when everyone has the latest fixes.
-
-**v1.0.11** — 2026-09-25
-  - A brand-new activation window: paste your key (there's a Paste button), press Activate, and clear messages tell you exactly what to do if something's wrong.
-  - New to Turnstyle? The activation window now walks you through getting your free key: create a free KVRNL account, claim Turnstyle, then paste the key. A button takes you straight there, and it works the same wherever you downloaded Turnstyle from.
-  - At startup, Turnstyle now tells you when it's checking your license instead of showing nothing.
-  - If KVRNL's servers are busy or down, Turnstyle keeps working and simply checks again later. It no longer mistakes an outage for an invalid key.
-  - Keys are tidied up for you when you paste them: extra spaces, line breaks, odd dashes and words copied along with the key are ignored.
-  - Stronger license protection, so every copy of Turnstyle is properly activated.
 
 Full history → **[kvrnl.io/changelog/turnstyle](https://kvrnl.io/changelog/turnstyle/)**
 
