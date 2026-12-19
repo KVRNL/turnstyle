@@ -71,6 +71,12 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.17** — 2026-12-18
+  - Turnstyle has a fresh look that matches the other KVRNL apps.
+  - Settings are rearranged: updates and what's new have their own Updates section, and Account shows your license key and this PC with buttons to copy them.
+  - Reporting a problem uses a simpler form, the same as in every KVRNL app.
+  - All your settings, cue points, controller mappings and library carry over unchanged.
+
 **v1.0.16** — 2026-12-18
   - The Manage account button in Settings now opens your KVRNL account page.
   - The license status in Settings now simply says Licensed.
@@ -86,10 +92,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v1.0.13** — 2026-09-26
   - Usage statistics now include basic facts about your PC - Windows version, processor, memory, screens, graphics, language and time zone - so we know what to test Turnstyle on. They still never include your music, file names or anything you type, and you can switch them off any time in Settings › General › Share usage statistics.
   - Feature use and any errors are now reported more clearly, and busy DJ sets send less.
-
-**v1.0.12** — 2026-09-25
-  - Turnstyle can now tell KVRNL which features get used and for how long, plus any errors, so we know what to improve next. It never includes your music, file names or anything you type, and you can switch it off any time in Settings › General › Share usage statistics.
-  - Your license check now also notes which version of Turnstyle you're running, so we can tell when everyone has the latest fixes.
 
 Full history → **[kvrnl.io/changelog/turnstyle](https://kvrnl.io/changelog/turnstyle/)**
 
